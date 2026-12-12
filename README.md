@@ -16,3 +16,8 @@ echo "#demo-repo2" > README.md
 ## Branching 
 
 Started learning branching, Understanding it's process and workflow.
+
+
+
+## Started working out branching and merging
+
