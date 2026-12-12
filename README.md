@@ -19,5 +19,5 @@ Started learning branching, Understanding it's process and workflow.
 
 
 
-## Started working out branching and merging
+## working out branching and merging
 
